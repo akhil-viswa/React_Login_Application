@@ -1,6 +1,6 @@
 import { useParams, useNavigate } from "react-router-dom";
 import React, { useEffect, useState } from "react";
-import {getUserById} from "../routes/services/userService";
+import {getUserById} from "../services/userService";
 import Button from "../components/Button";
 
 function UserEdit() {

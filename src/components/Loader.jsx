@@ -1,9 +1,9 @@
-
+const isEnabled = process.env.REACT_APP_FEATURE_TOGGLE === "true";
 function Loading(){
     return (
-    <div className="d-flex justify-content-center align-items-center" style={{ height: "50vh" }}>
+    isEnabled ? <div className="d-flex justify-content-center align-items-center" style={{ height: "50vh" }}>
       <div className="spinner-border" role="status"></div>
-    </div>
+    </div> : <div>Loading...</div> 
   );
 }
 

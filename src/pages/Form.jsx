@@ -2,7 +2,7 @@ import React, { useRef } from "react";
 import { useNavigate } from "react-router-dom";
 import "bootstrap/dist/css/bootstrap.min.css";
 import Loading from "../components/Loader";
-import { getUsers } from "../routes/services/userService";
+import { getUsers } from "../services/userService";
 import useFetch from "../hooks/useFetch";
 
 function Form() {
