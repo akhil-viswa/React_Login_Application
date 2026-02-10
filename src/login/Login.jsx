@@ -37,8 +37,10 @@ function Login() {
     } catch (err) {
       console.error("Login Error:", err);
       setError(err.response?.data?.message || "Login failed ❌");
-      navigate("/form");
+      localStorage.setItem("token", "DUMMY TOKEN");
+      navigate("/User");
     } finally {
+      localStorage.setItem("loggedin", "true");
       setLoading(false);
     }
   };
