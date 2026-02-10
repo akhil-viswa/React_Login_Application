@@ -1,5 +1,5 @@
 import useFetch from "./useFetch";
-import { getUsers } from "../services/userService";
+import { getUsers } from "../routes/services/userService";
 
 function useUsers() {
   const { data, loading, error } = useFetch(getUsers, []);
