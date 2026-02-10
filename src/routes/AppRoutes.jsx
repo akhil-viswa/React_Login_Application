@@ -2,7 +2,7 @@ import React, { Suspense } from "react";
 import { Routes, Route } from "react-router-dom";
 
 // Lazy-loaded pages
-const Counter = React.lazy(() => import("../user_page/Counter"));
+const Counter = React.lazy(() => import("../pages/Counter"));
 const Login = React.lazy(() => import("../login/Login"));
 const User = React.lazy(() => import("../pages/Form"));
 const UserDetails = React.lazy(() => import("../pages/UserDetails"));
